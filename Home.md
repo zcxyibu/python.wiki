@@ -7,5 +7,5 @@ python2：SimpleHTTPServer
 ***
 
 ### 语言   键盘输入    脚本传值
-shell      read       $1  
-python     input      sys.argv[1]  
+`shell      read         $1  `  
+`python     input      sys.argv[1]  `  
