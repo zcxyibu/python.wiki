@@ -3,21 +3,21 @@
 1. 创建蜘蛛  
 scrapy startproject 名称
 2. 结构  
-`import scrapy  `
-`class simpleUrl(scrapy.Spider):  `
-    `name = "simpleUrl" #蜘蛛名  `
-    `start_urls = [  #另外一种写法，无需定义start_requests方法，调用的方法名必须为parse  `
-        `'http://lab.scrapyd.cn/page/1/',  `
-        `'http://lab.scrapyd.cn/page/2/',  `
-    `]  `
-    `def parse(self, response):  `
-        `page = response.url.split("/")[-2]  `
-        `filename = 'mingyan-%s.html' % page  `
-        `with open(filename, 'wb') as f:  `
-            `f.write(response.body)  `
-        `self.log('保存文件: %s' % filename)  `
+`import scrapy  `  
+`class simpleUrl(scrapy.Spider):  `  
+    `name = "simpleUrl" #蜘蛛名  `  
+    `start_urls = [  #另外一种写法，无需定义start_requests方法，调用的方法名必须为parse  `  
+        `'http://lab.scrapyd.cn/page/1/',  `  
+        `'http://lab.scrapyd.cn/page/2/',  `  
+    `]  `  
+    `def parse(self, response):  `  
+        `page = response.url.split("/")[-2]  `  
+        `filename = 'mingyan-%s.html' % page  `  
+        `with open(filename, 'wb') as f:  `  
+            `f.write(response.body)  `  
+        `self.log('保存文件: %s' % filename)  `  
 3. 调试工具  
-scrapy shell http://www.baidu.com  
+scrapy shell http://www.baidu.com    
 response.css('title').extract()[0])
 4. 运行蜘蛛  
 scrapy crawl XX
