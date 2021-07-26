@@ -1,8 +1,8 @@
 通过Anaconda安装scrapy  
 
-1. 创建蜘蛛
+1. 创建蜘蛛  
 scrapy startproject 名称
-2. 结构
+2. 结构  
 import scrapy  
 class simpleUrl(scrapy.Spider):  
     name = "simpleUrl" #蜘蛛名  
@@ -16,10 +16,10 @@ class simpleUrl(scrapy.Spider):
         with open(filename, 'wb') as f:  
             f.write(response.body)  
         self.log('保存文件: %s' % filename)  
-3. 调试工具
+3. 调试工具  
 scrapy shell http://www.baidu.com  
 response.css('title').extract()[0])
-4. 运行蜘蛛
+4. 运行蜘蛛  
 scrapy crawl XX
 
 ### 解析网页
