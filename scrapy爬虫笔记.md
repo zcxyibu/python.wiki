@@ -26,11 +26,11 @@ scrapy crawl XX
 1. BeautifulSoup4
 2. lxml 
 3. Selectors（xpath、re、css）
-例子：  
-> <base href='http://example.com/' />    
-> response.xpath('//base/@href').extract()    
-> response.css('base::attr(href)').extract()    
-> response.xpath('//a[contains(@href, "image")]/text()').re(r'Name:\s*(.*)')    
+例子：    
+> <base href='http://example.com/' />      
+> response.xpath('//base/@href').extract()      
+> response.css('base::attr(href)').extract()      
+> response.xpath('//a[contains(@href, "image")]/text()').re(r'Name:\s*(.*)')     
 
 ### 目录结构
 spiders：存储爬虫代码目录  
